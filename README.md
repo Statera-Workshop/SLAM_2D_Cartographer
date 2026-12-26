@@ -8,7 +8,7 @@
 | Role | non-learning baseline (counted apart from the models, decision 41) |
 | weights_origin | not_applicable (non-learning) |
 | evidence_level | not_applicable |
-| S verdict | **pass**, seed repeats 3/4 pass (see table below) |
+| S verdict | **pass**, seed repeats 4/4 pass (see table below) |
 | Training / inference / checkpoint / functional validation | S check only / not_tested / not published / not_tested |
 <!-- registry:end -->
 
@@ -22,7 +22,7 @@ Part of the *Physical AI* model library of **Statera-Workshop** (PAI-SG Phase 5)
 | Verdict | **pass** - below odometry alone |
 | Metric | online position RMSE m (lower is better) = **0.1728** (reference: chance / trivial baseline = 1.3948) |
 | Compute | CPU, seed 777 |
-| Seed repeats (778-781) | 3/4 pass |
+| Seed repeats (778-781) | 4/4 pass |
 
 
 ## Notes
